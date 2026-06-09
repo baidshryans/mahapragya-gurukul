@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Campus &amp; Facilities — Mahapragya Gurukul, Ludhiana</title>
+<meta name="description" content="The Mahapragya Gurukul campus — smart classrooms, labs, library, sports facilities, arts studios, meditation hall, dining and transport on Hambran Road, Phagla, Ludhiana."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.fac-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+@media(max-width:860px){.fac-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.fac-grid{grid-template-columns:1fr}}
+.fac-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .3s,box-shadow .3s}
+.fac-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px -26px rgba(20,58,43,.4)}
+.fac-img{aspect-ratio:16/10;overflow:hidden;position:relative}
+.fac-img .photo-ph{position:absolute;inset:0;border-radius:0}
+.fac-img img{width:100%;height:100%;object-fit:cover;display:block}
+.fac-body{padding:1.3rem 1.4rem 1.6rem}
+.fac-body h3{font-family:var(--serif);font-size:1.1rem;color:var(--forest);margin-bottom:.45rem}
+.fac-body p{font-size:.9rem;color:#42594c;line-height:1.6;max-width:none}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Mahapragya Gurukul home">
+      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" stroke="var(--forest)" stroke-width="2"/>
+        <circle cx="32" cy="32" r="30" stroke="var(--brass)" stroke-width="2" stroke-dasharray="2 6" opacity=".7"/>
+        <path d="M32 47V28" stroke="var(--forest)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M32 30c-6-2-9-7-8-13 6 0 10 5 8 13Z" fill="var(--leaf)"/>
+        <path d="M32 33c6-3 9-8 8-15-6 0-11 6-8 15Z" fill="var(--emerald)"/>
+        <path d="M24 47h16" stroke="var(--forest)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M27 47c0-3 2-5 5-5s5 2 5 5" stroke="var(--forest)" stroke-width="2" fill="none"/>
+      </svg>
+      <span class="name">Mahapragya Gurukul<small>Ludhiana</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-dropdown">
+        <a href="about.html">About <span class="dd-chevron" aria-hidden="true">&#9662;</span></a>
+        <ul class="dropdown" role="menu">
+          <li><a href="about.html">About the School</a></li>
+          <li><a href="neo-gurukul.html">Neo Gurukul</a></li>
+          <li><a href="pastoral-care.html">Pastoral Care</a></li>
+        </ul>
+      </li>
+      <li><a href="academics.html">Academics</a></li>
+      <li class="has-dropdown active">
+        <a href="campus-facilities.html">Campus Life <span class="dd-chevron" aria-hidden="true">&#9662;</span></a>
+        <ul class="dropdown" role="menu">
+          <li><a href="campus-facilities.html" aria-current="page">Campus &amp; Facilities</a></li>
+          <li><a href="sports-curricular.html">Sports &amp; Co-Curricular</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="principal.html">Leadership <span class="dd-chevron" aria-hidden="true">&#9662;</span></a>
+        <ul class="dropdown" role="menu">
+          <li><a href="principal.html">Principal</a></li>
+          <li><a href="advisory-board.html">Advisory Board</a></li>
+          <li><a href="management.html">Management</a></li>
+        </ul>
+      </li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a class="btn btn--ghost" href="admissions.html">Admissions</a></li>
+      <li><a class="btn btn--solid" href="contact.html">Contact Us</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="banner">
+  <svg class="leafwm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22c0-6 0-10-4-14C8 4 12 4 12 10c0-6 4-6 4-2-4 4-4 8-4 14Z"/></svg>
+  <div class="wrap">
+    <span class="eyebrow">Campus Life</span>
+    <h1>Campus &amp; Facilities</h1>
+    <p class="lead">Hambran Road, Phagla — a campus built for calm, curiosity and purposeful activity. Every space designed to support how children actually learn.</p>
+    <p class="crumb"><a href="index.html">Home</a> · Campus Life · Campus &amp; Facilities</p>
+  </div>
+</section>
+
+<!-- CAMPUS INTRO -->
+<section>
+  <div class="wrap split reveal">
+    <div>
+      <span class="eyebrow">The campus</span>
+      <h2 style="margin-top:.8rem">Designed for learning, built for life</h2>
+      <p class="lead" style="margin-top:1rem">A school's spaces shape its culture. At Mahapragya Gurukul, every facility — from the classroom to the dining hall — is intentional. Open enough to breathe. Focused enough to work. Green enough to feel alive.<!-- CONFIRM --></p>
+      <ul class="feature-list" style="margin-top:1.6rem">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Purpose-built campus on Hambran Road, Phagla, Ludhiana</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Small classes — facilities scaled for personal attention, not mass throughput</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Safe, green and welcoming — a place children want to spend the day</span></li>
+      </ul>
+    </div>
+    <div>
+      <!-- Replace with: <img src="images/campus-overview.jpg" alt="Mahapragya Gurukul — campus overview"> -->
+      <div class="photo-ph" style="aspect-ratio:4/3;border-radius:var(--r)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+        <span class="lbl">Campus overview or aerial / entrance shot</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACILITIES GRID -->
+<section class="tint">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="eyebrow">Facilities</span>
+      <h2>Every space serves a purpose</h2>
+      <p class="lead">Facilities below are part of the campus plan. Confirm which are ready at launch.<!-- CONFIRM --></p>
+    </div>
+    <div class="fac-grid">
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-classrooms.jpg" alt="Smart classrooms"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">Smart classroom</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Smart Classrooms</h3>
+          <p>Interactive boards, well-lit spaces and furniture arranged for discussion — not just rows facing a blackboard. Small enough that every seat is a front seat.<!-- CONFIRM --></p>
+        </div>
+      </article>
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-labs.jpg" alt="Science and computer labs"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">Science or computer lab</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Science &amp; Computer Labs</h3>
+          <p>Fully equipped labs where experiments happen in real life, not just in textbooks. Coding, robotics and digital literacy alongside biology, chemistry and physics.<!-- CONFIRM equipment --></p>
+        </div>
+      </article>
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-library.jpg" alt="Library and reading rooms"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">Library or reading room</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Library &amp; Reading Rooms</h3>
+          <p>A quiet home for books, research and independent thought. Curated for every age, with space to sit with something that interests you without being told to.<!-- CONFIRM --></p>
+        </div>
+      </article>
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-sports.jpg" alt="Sports fields and courts"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">Sports field or court</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Sports Fields &amp; Courts</h3>
+          <p>Outdoor and indoor sports facilities for cricket, football, basketball, athletics and more. Space for daily movement — not just a PE class once a week.<!-- CONFIRM sports available --></p>
+        </div>
+      </article>
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-arts.jpg" alt="Music, dance and arts studios"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">Arts, music or dance studio</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Music, Dance &amp; Arts Studios</h3>
+          <p>Dedicated studios for music (vocal and instrumental), classical and contemporary dance, and visual arts. Creative disciplines taught seriously, not casually.<!-- CONFIRM --></p>
+        </div>
+      </article>
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-meditation.jpg" alt="Meditation and assembly hall"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">Meditation or assembly hall</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Meditation &amp; Assembly Hall</h3>
+          <p>A calm, open space where the school day begins — shared moments of stillness, reflection and community that set the tone before lessons start.<!-- CONFIRM --></p>
+        </div>
+      </article>
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-dining.jpg" alt="Dining hall"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">Dining hall or kitchen</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Dining Hall</h3>
+          <p>Freshly prepared, nutritionally balanced vegetarian meals served in a shared dining space. Lunch is not rushed — it is a midday pause that children look forward to.<!-- CONFIRM menu and diet policy --></p>
+        </div>
+      </article>
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-transport.jpg" alt="Safe school transport"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">School transport / bus</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Safe Transport</h3>
+          <p>GPS-tracked buses on select routes in and around Ludhiana. Transport is an optional add-on — contact us to confirm routes covering your area.<!-- CONFIRM routes --></p>
+        </div>
+      </article>
+
+      <article class="fac-card reveal">
+        <div class="fac-img">
+          <!-- <img src="images/fac-medical.jpg" alt="Medical and care room"> -->
+          <div class="photo-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg><span class="lbl">Medical or care room</span></div>
+        </div>
+        <div class="fac-body">
+          <h3>Medical &amp; Care Room</h3>
+          <p>On-campus medical support for day-to-day care. Trained staff available through the school day. Parents are notified promptly whenever care is needed.<!-- CONFIRM staffing --></p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section>
+  <div class="wrap split reveal">
+    <div>
+      <span class="eyebrow">Location</span>
+      <h2 style="margin-top:.8rem">Hambran Road, Phagla</h2>
+      <p class="lead" style="margin-top:1rem">The campus sits on Hambran Road in Phagla, approximately 12 km from central Ludhiana — accessible, green and away from the noise of the city.</p>
+      <ul class="cinfo" style="margin-top:1.6rem">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><div class="k">Address</div><div class="v"><a href="https://maps.app.goo.gl/KCgNkURTDWqkpDDq7" target="_blank" rel="noopener">Hambran Road, Phagla, Ludhiana &mdash; 142027, Punjab</a></div></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <div><div class="k">Office hours</div><div class="v">Mon&ndash;Sat &middot; 9:00am &ndash; 4:00pm</div></div>
+        </li>
+      </ul>
+      <a class="btn btn--solid" href="contact.html#enquire" style="margin-top:1.6rem">Book a campus visit <span class="arr">&#8594;</span></a>
+    </div>
+    <div>
+      <div style="border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10">
+        <iframe title="Mahapragya Gurukul location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Hambran%20Road%20Phagla%20Ludhiana%20142027&z=13&output=embed"
+          style="width:100%;height:100%;border:0;display:block"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <svg class="leafwm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22c0-6 0-10-4-14C8 4 12 4 12 10c0-6 4-6 4-2-4 4-4 8-4 14Z"/></svg>
+      <div><h2>See the campus in person</h2><p>A visit is worth a thousand words. Come and feel the space for yourself.</p></div>
+      <a class="btn btn--light" href="contact.html#enquire">Book a visit <span class="arr">&#8594;</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" stroke="#fff" stroke-width="2"/>
+            <circle cx="32" cy="32" r="30" stroke="var(--brass)" stroke-width="2" stroke-dasharray="2 6" opacity=".8"/>
+            <path d="M32 47V28" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M32 30c-6-2-9-7-8-13 6 0 10 5 8 13Z" fill="var(--leaf)"/>
+            <path d="M32 33c6-3 9-8 8-15-6 0-11 6-8 15Z" fill="#9ec9b1"/>
+            <path d="M24 47h16" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="name">Mahapragya Gurukul</span>
+        </a>
+        <p class="intro">A day-boarding school in Ludhiana, rooted in the values of the gurukul and built for the world ahead.</p>
+      </div>
+      <div class="f-col"><h4>Campus Life</h4><a href="campus-facilities.html">Campus &amp; Facilities</a><a href="sports-curricular.html">Sports &amp; Co-Curricular</a><a href="gallery.html">Gallery</a></div>
+      <div class="f-col"><h4>Admissions</h4><a href="admissions.html">How to apply</a><a href="admissions.html#fees">Fees</a><a href="contact.html#enquire">Enquire</a></div>
+      <div class="f-col"><h4>Reach us</h4>
+        <a href="https://maps.app.goo.gl/KCgNkURTDWqkpDDq7" target="_blank" rel="noopener">Hambran Road, Phagla, Ludhiana &ndash; 142027</a>
+        <a href="tel:+918909346041">+91 89093 46041</a>
+        <a href="mailto:info@mahapragyagurukul.com">info@mahapragyagurukul.com</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>&copy; <span id="yr"></span> Mahapragya Gurukul, Ludhiana. All rights reserved.</span>
+      <span>Inaugural session 2026&ndash;27 &middot; Admissions open</span>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mahapragya Gurukul — A Day-Boarding School in Ludhiana</title>
+<meta name="description" content="Mahapragya Gurukul is a day-boarding school in Ludhiana rooted in the values of the gurukul — where character, curiosity and academic rigour grow together. Admissions open for 2026–27." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Mahapragya Gurukul home">
+      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" stroke="var(--forest)" stroke-width="2"/>
+        <circle cx="32" cy="32" r="30" stroke="var(--brass)" stroke-width="2" stroke-dasharray="2 6" opacity=".7"/>
+        <path d="M32 47V28" stroke="var(--forest)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M32 30c-6-2-9-7-8-13 6 0 10 5 8 13Z" fill="var(--leaf)"/>
+        <path d="M32 33c6-3 9-8 8-15-6 0-11 6-8 15Z" fill="var(--emerald)"/>
+        <path d="M24 47h16" stroke="var(--forest)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M27 47c0-3 2-5 5-5s5 2 5 5" stroke="var(--forest)" stroke-width="2" fill="none"/>
+      </svg>
+      <span class="name">Mahapragya Gurukul<small>Ludhiana</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li class="has-dropdown">
+        <a href="about.html">About <span class="dd-chevron" aria-hidden="true">&#9662;</span></a>
+        <ul class="dropdown" role="menu">
+          <li><a href="about.html">About the School</a></li>
+          <li><a href="neo-gurukul.html">Neo Gurukul</a></li>
+          <li><a href="pastoral-care.html">Pastoral Care</a></li>
+        </ul>
+      </li>
+      <li><a href="academics.html">Academics</a></li>      <li class="has-dropdown">
+        <a href="campus-facilities.html">Campus Life <span class="dd-chevron" aria-hidden="true">&#9662;</span></a>
+        <ul class="dropdown" role="menu">
+          <li><a href="campus-facilities.html">Campus &amp; Facilities</a></li>
+          <li><a href="sports-curricular.html">Sports &amp; Co-Curricular</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="principal.html">Leadership <span class="dd-chevron" aria-hidden="true">▾</span></a>
+        <ul class="dropdown" role="menu">
+          <li><a href="principal.html">Principal</a></li>
+          <li><a href="advisory-board.html">Advisory Board</a></li>
+          <li><a href="management.html">Management</a></li>
+        </ul>
+      </li>
+      <li><a href="gallery.html">Gallery</a></li>      <li><a class="btn btn--ghost" href="admissions.html">Admissions</a></li>
+      <li><a class="btn btn--solid" href="contact.html">Contact Us</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content reveal">
+    <span class="eyebrow">A Day-Boarding School &middot; Inaugural Session 2026&ndash;27</span>
+    <h1>Deep roots.<br><em>A modern reach.</em></h1>
+    <p class="deva">&#2350;&#2361;&#2366;&#2346;&#2381;&#2352;&#2332;&#2381;&#2334;&#2366; &#2327;&#2369;&#2352;&#2369;&#2325;&#2369;&#2354; &mdash; <span style="font-family:var(--sans);font-size:.78rem;color:#5a7164;letter-spacing:.06em">&ldquo;the wisdom of the gurukul, for the world ahead&rdquo;</span></p>
+    <p class="lead">Mahapragya Gurukul brings the holistic spirit of the gurukul to a contemporary day-boarding school in Ludhiana &mdash; a place where character, curiosity and academic rigour are taught to grow together.</p>
+    <div class="hero-cta">
+      <a class="btn btn--solid" href="admissions.html">Apply for admission <span class="arr">&rarr;</span></a>
+      <a class="btn btn--ghost" href="gallery.html">See the campus</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="n">1&thinsp;:&thinsp;15</div><div class="l">Planned class ratio<!-- CONFIRM --></div></div>
+      <div class="stat"><div class="n">Nursery&ndash;XII</div><div class="l">A continuous learning journey</div></div>
+      <div class="stat"><div class="n">8am&ndash;4pm</div><div class="l">A full, structured school day<!-- CONFIRM --></div></div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <!-- Replace with: <img src="images/campus-hero.jpg" alt="Mahapragya Gurukul &mdash; main school building"> -->
+    <div class="photo-ph">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+      <span class="lbl">School building or campus entrance</span>
+    </div>
+  </div>
+</section>
+
+<div class="wrap divider" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c0-6 0-10-4-14C8 4 12 4 12 10c0-6 4-6 4-2-4 4-4 8-4 14Z"/></svg>
+</div>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap">
+    <h2 class="reveal">An education is not a race to be won.<br>It is a <em>character to be built.</em></h2>
+    <p class="reveal lead" style="margin-inline:auto;text-align:center">The gurukul understood this long ago: that knowledge means little without values, discipline and a steady mind. Mahapragya Gurukul carries that idea forward — pairing time-honoured principles with modern teaching, technology and outcomes, so children are prepared not just for examinations, but for life.</p>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section id="philosophy" class="tint">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="eyebrow">Our Philosophy</span>
+      <h2>Four pillars, one balanced child</h2>
+      <p class="lead">Every part of school life is designed to develop the whole person — mind, character, spirit and body — in equal measure.</p>
+    </div>
+    <div class="cards4">
+      <article class="card pillar reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2Z"/><path d="M9 7h6M9 11h4"/></svg>
+        <span class="sk">विद्या</span><h3>Vidya — Knowledge</h3>
+        <p>Rigorous, inquiry-led academics that build deep understanding and a genuine love of finding out.</p>
+      </article>
+      <article class="card pillar reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg>
+        <span class="sk">संस्कार</span><h3>Sanskar — Character</h3>
+        <p>Honesty, respect, gratitude and responsibility — values lived every day, not lectured once a term.</p>
+      </article>
+      <article class="card pillar reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5l-4 8a3 3 0 0 0 3 4h6a3 3 0 0 0 3-4l-4-8V3"/><path d="M7.5 15h9"/></svg>
+        <span class="sk">विज्ञान</span><h3>Vigyan — Innovation</h3>
+        <p>Science, technology and design thinking that turn curiosity into creation for a changing world.</p>
+      </article>
+      <article class="card pillar reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="3"/><path d="M12 9v7M8 13c1.5 1 6.5 1 8 0M9 21l3-5 3 5"/></svg>
+        <span class="sk">स्वास्थ्य</span><h3>Swasthya — Wellbeing</h3>
+        <p>Yoga, mindfulness, sport and nutrition that keep body and mind calm, strong and ready to learn.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DAY-BOARDING -->
+<section id="dayboarding">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">The Day-Boarding Model</span>
+      <h2 style="margin-top:.8rem">The immersion of a boarding school. Every evening at home.</h2>
+      <p class="lead" style="margin-top:1rem">A longer, well-structured day means learning, study, sport and the arts all happen at school — guided by teachers. Children return home in the evening unwound, with homework done and time left for family.</p>
+      <ul class="feature-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Supervised study</strong> — homework and revision completed at school with teachers on hand.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Balanced meals</strong> — freshly prepared, wholesome nutrition through the day.<!-- CONFIRM --></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Sport &amp; arts built in</strong> — part of the timetable, not an afterthought.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Evenings restored to families</strong> — the school day stays at school.</span></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h3 style="margin-bottom:1.4rem">A day at the Gurukul</h3>
+      <ul class="rhythm">
+        <li><div class="time">Morning</div><div class="t">Stillness &amp; assembly</div><div class="d">A few quiet minutes of breathing and reflection to begin with a settled mind.</div></li>
+        <li><div class="time">Forenoon</div><div class="t">Core academics</div><div class="d">Focused lessons in language, mathematics, science and the humanities.</div></li>
+        <li><div class="time">Midday</div><div class="t">Meal &amp; open air</div><div class="d">A shared, wholesome lunch followed by free time outdoors.</div></li>
+        <li><div class="time">Afternoon</div><div class="t">Studio, lab &amp; field</div><div class="d">Projects, experiments, the arts and sport — learning by doing.</div></li>
+        <li><div class="time">Evening</div><div class="t">Guided study</div><div class="d">Homework finished at school, so home stays home.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- GURUKUL WAY teaser -->
+<section class="forest-bg">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">The Gurukul Way</span>
+      <h2 style="margin-top:.8rem">Rooted in the Science of Living</h2>
+      <p class="lead" style="margin-top:1rem">Our name honours the educational vision of Acharya Mahapragya — <em>Jeevan Vigyan</em>, the Science of Living. Alongside a modern CBSE-aligned curriculum, children practise Preksha meditation, yoga and value education that steady the mind and shape the character.<!-- CONFIRM board & affiliation --></p>
+      <a class="btn btn--light" href="academics.html" style="margin-top:1.6rem">Explore our approach <span class="arr">→</span></a>
+    </div>
+    <div class="reveal">
+      <ul class="rhythm">
+        <li><div class="time">Mentor bond</div><div class="t">Teachers who truly know each child</div><div class="d">Small classes make guidance personal, the way an acharya knows a student.</div></li>
+        <li><div class="time">Stillness</div><div class="t">Preksha meditation &amp; yoga</div><div class="d">Daily practice for focus, calm and self-awareness.</div></li>
+        <li><div class="time">Experience</div><div class="t">Learning by doing</div><div class="d">Labs, projects, field visits and the arts make knowledge real.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="wrap">
+    <div class="s-head center reveal">
+      <span class="eyebrow">Why Mahapragya Gurukul</span>
+      <h2>Why families choose us</h2>
+      <p class="lead" style="margin-inline:auto;text-align:center">Six things we get right &mdash; for every child, every day.</p>
+    </div>
+    <div class="why-rows">
+      <div class="why-row reveal">
+        <div class="wr-left">
+          <span class="wr-num">01</span>
+          <h3>Interactive Learning</h3>
+        </div>
+        <div class="wr-right">
+          <p>Teaching through active discussion, open questioning and student-led reasoning. Our students learn to deeply understand and practically apply concepts to real-world contexts, rather than simply memorising them theoretically.</p>
+        </div>
+        <div class="wr-photo">
+          <!-- Replace with: <img src="images/interactive-learning.jpg" alt="Students in a discussion or hands-on lesson"> -->
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+            <span class="lbl">Students in a discussion or hands-on lesson</span>
+          </div>
+        </div>
+      </div>
+      <div class="why-row reveal">
+        <div class="wr-left">
+          <span class="wr-num">02</span>
+          <h3>Overall Development</h3>
+        </div>
+        <div class="wr-right">
+          <p>A modern day-boarding structure where sports, arts, culture and co-curriculars are treated at par with academics &mdash; to ensure the complete, holistic growth of every child.</p>
+        </div>
+        <div class="wr-photo">
+          <!-- Replace with: <img src="images/overall-development.jpg" alt="Sport, arts or a co-curricular activity"> -->
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+            <span class="lbl">Sport, arts or a co-curricular activity</span>
+          </div>
+        </div>
+      </div>
+      <div class="why-row reveal">
+        <div class="wr-left">
+          <span class="wr-num">03</span>
+          <h3>Pastoral Care</h3>
+        </div>
+        <div class="wr-right">
+          <p>Small, tight-knit tutorial groups of just 10 to 15 peers. Every single student has a dedicated personal mentor &mdash; a modern Guru who actively guides their personal development, character and overall well-being.</p>
+        </div>
+        <div class="wr-photo">
+          <!-- Replace with: <img src="images/pastoral-care.jpg" alt="A teacher with a small group or one-on-one"> -->
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+            <span class="lbl">A teacher with a small group or one-on-one</span>
+          </div>
+        </div>
+      </div>
+      <div class="why-row reveal">
+        <div class="wr-left">
+          <span class="wr-num">04</span>
+          <h3>Well-Rounded Personalities</h3>
+        </div>
+        <div class="wr-right">
+          <p>All three core facets of a child&rsquo;s growth &mdash; academics, character and physical well-being &mdash; are nurtured together, so every student leaves confident, capable and grounded.<!-- CONFIRM --></p>
+        </div>
+        <div class="wr-photo">
+          <!-- Replace with: <img src="images/well-rounded-personalities.jpg" alt="Students engaged in varied activities"> -->
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+            <span class="lbl">Students engaged in varied activities</span>
+          </div>
+        </div>
+      </div>
+      <div class="why-row reveal">
+        <div class="wr-left">
+          <span class="wr-num">05</span>
+          <h3>Neo Gurukul</h3>
+        </div>
+        <div class="wr-right">
+          <p>A single-stop destination for all of a child&rsquo;s learning needs &mdash; blending the timeless guru&ndash;student bond of the gurukul with the facilities, technology and curriculum of a modern school.<!-- CONFIRM --></p>
+        </div>
+        <div class="wr-photo">
+          <!-- Replace with: <img src="images/neo-gurukul.jpg" alt="The school building, campus or community"> -->
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+            <span class="lbl">The school building, campus or community</span>
+          </div>
+        </div>
+      </div>
+      <div class="why-row reveal">
+        <div class="wr-left">
+          <span class="wr-num">06</span>
+          <h3>Individual Attention</h3>
+        </div>
+        <div class="wr-right">
+          <p>An intimate, high-engagement learning environment where small groups and low student-teacher ratios mean no child is ever lost in the crowd.<!-- CONFIRM --></p>
+        </div>
+        <div class="wr-photo">
+          <!-- Replace with: <img src="images/individual-attention.jpg" alt="A teacher giving focused, personal guidance"> -->
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+            <span class="lbl">A teacher giving focused, personal guidance</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- PHOTO STRIP -->
+<section class="tint">
+  <div class="wrap">
+    <div class="s-head center reveal">
+      <span class="eyebrow">Life at the Gurukul</span>
+      <h2>See it for yourself</h2>
+      <p class="lead" style="margin-inline:auto;text-align:center">A glimpse of learning, play and community at Mahapragya Gurukul.</p>
+    </div>
+    <div class="photo-strip reveal">
+      <figure class="strip-main">
+        <!-- Replace with: <img src="images/campus.jpg" alt="Mahapragya Gurukul — campus and grounds"> -->
+        <div class="photo-ph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+          <span class="lbl">Campus buildings and open grounds</span>
+        </div>
+        <figcaption>Our campus · Hambran Road, Phagla, Ludhiana</figcaption>
+      </figure>
+      <div class="strip-stack">
+        <figure>
+          <!-- Replace with: <img src="images/classroom.jpg" alt="Students in a learning session"> -->
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+            <span class="lbl">Students in a classroom</span>
+          </div>
+          <figcaption>Interactive learning in action</figcaption>
+        </figure>
+        <figure>
+          <!-- Replace with: <img src="images/activities.jpg" alt="Sport, arts and co-curricular activities"> -->
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+            <span class="lbl">Sport, arts and activities</span>
+          </div>
+          <figcaption>Beyond the classroom</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY teaser -->
+<section class="tint">
+  <div class="wrap">
+    <div class="s-head center reveal">
+      <span class="eyebrow">Campus Life</span>
+      <h2>A glimpse of the Gurukul</h2>
+      <p class="lead">Open, green and purpose-built — a campus designed for calm and curiosity.</p>
+    </div>
+    <div class="reveal" style="text-align:center">
+      <a class="btn btn--ghost" href="gallery.html">View the gallery <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPUS PROOF PHOTO -->
+<section style="padding:0;overflow:hidden">
+  <div class="photo-wide reveal">
+    <!-- Replace with: <img src="images/campus-wide.jpg" alt="Mahapragya Gurukul — school building and community"> -->
+    <div class="photo-ph">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m3 17 5-4 4 3 4-4 5 5"/></svg>
+      <span class="lbl">School building, grounds or a full community gathering</span>
+    </div>
+  </div>
+</section>
+
+<!-- ADMISSIONS CTA -->
+<section>
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <svg class="leafwm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22c0-6 0-10-4-14C8 4 12 4 12 10c0-6 4-6 4-2-4 4-4 8-4 14Z"/></svg>
+      <div>
+        <h2>Admissions for 2026–27 are open</h2>
+        <p>Limited seats for our founding session. View fees, download the prospectus and enquire.</p>
+      </div>
+      <a class="btn btn--light" href="admissions.html">Admissions &amp; fees <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="brand" href="index.html" aria-label="Mahapragya Gurukul home">
+          <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" stroke="#fff" stroke-width="2"/>
+            <circle cx="32" cy="32" r="30" stroke="var(--brass)" stroke-width="2" stroke-dasharray="2 6" opacity=".8"/>
+            <path d="M32 47V28" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M32 30c-6-2-9-7-8-13 6 0 10 5 8 13Z" fill="var(--leaf)"/>
+            <path d="M32 33c6-3 9-8 8-15-6 0-11 6-8 15Z" fill="#9ec9b1"/>
+            <path d="M24 47h16" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="name">Mahapragya Gurukul</span>
+        </a>
+        <p class="intro">A day-boarding school in Ludhiana, rooted in the values of the gurukul and built for the world ahead. <span style="font-family:var(--deva);color:#cfe2d6">महाप्रज्ञा गुरुकुल</span></p>
+      </div>
+      <div class="f-col"><h4>Explore</h4>
+        <a href="about.html">About</a><a href="academics.html">Academics</a><a href="gallery.html">Gallery</a>
+      </div>
+      <div class="f-col"><h4>Admissions</h4>
+        <a href="admissions.html">How to apply</a><a href="admissions.html#fees">Fees</a><a href="admissions.html#prospectus">Prospectus</a><a href="contact.html#enquire">Enquire</a>
+      </div>
+      <div class="f-col"><h4>Reach us</h4>
+        <a href="https://maps.app.goo.gl/KCgNkURTDWqkpDDq7" target="_blank" rel="noopener">Hambran Road, Phagla,<br>Ludhiana – 142027</a>
+        <a href="tel:+918909346041">+91 89093 46041</a>
+        <a href="mailto:info@mahapragyagurukul.com">info@mahapragyagurukul.com</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="yr"></span> Mahapragya Gurukul, Ludhiana. All rights reserved.</span>
+      <span>Inaugural session 2026–27 · Admissions open</span>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
