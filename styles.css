@@ -479,3 +479,20 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf);bo
 /* ════════ PASTORAL CARE ════════ */
 .mentor-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
 @media(max-width:640px){.mentor-grid{grid-template-columns:1fr}}
+
+/* ════════ MANAGEMENT COMMITTEE GRID ════════ */
+.mc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+@media(max-width:900px){.mc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.mc-grid{grid-template-columns:1fr}}
+.mc-card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:8px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.25rem;transition:transform .25s ease, box-shadow .25s ease}
+.mc-card:hover{transform:translateY(-2px);box-shadow:0 12px 24px -18px rgba(20,58,43,.32)}
+.mc-card h4{font-family:var(--serif);font-size:1.02rem;font-weight:500;color:var(--forest);margin:0;line-height:1.25}
+.mc-card .mc-role{font-size:.8rem;color:var(--emerald);font-weight:500}
+.mc-card .mc-edu{font-size:.74rem;color:#6c7e74;font-style:italic}
+
+/* ════════ ACCESSIBILITY GRID ════════ */
+.access-grid{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+@media(max-width:560px){.access-grid{grid-template-columns:1fr}}
+.access-grid li{display:flex;justify-content:space-between;align-items:center;padding:.7rem .95rem;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:6px}
+.access-grid .area{font-family:var(--serif);color:var(--forest);font-weight:500}
+.access-grid .time{font-size:.85rem;color:var(--emerald);font-weight:600}
